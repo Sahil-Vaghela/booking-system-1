@@ -1,0 +1,7 @@
+{
+  "name": "booking system",
+  "description": "A professional table booking system with real-time status tracking, administrative controls, and an AI-powered reservation assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
